@@ -9,7 +9,14 @@ Key Binding|Mode| Description|
 <kbd>SPC Q</kbd> |Normal| quit-without-saving
 <kbd>SPC d</kbd> |Normal| half-page-down
 <kbd>SPC u</kbd> |Normal| half-page-up
-
+<kbd>Ctrl h</kbd>| Command| left
+<kbd>Ctrl j</kbd>| Command| next-command
+<kbd>Ctrl k</kbd>| Command| previous-command
+<kbd>Ctrl l</kbd>| Command| right
+<kbd>Ctrl a</kbd>| Command| first-of-line
+<kbd>Ctrl e</kbd>| Command| end-of-line
+<kbd>Ctrl d</kbd>| Command| delete
+       
 
 
 ### Buffer
@@ -23,15 +30,7 @@ Key Binding|Mode| Description|
 <kbd>SPC b d</kbd> |Normal| delete-buffer
 <kbd>SPC b k</kbd> |Normal| kill-buffer
 <kbd>SPC [1-9]</kbd> |Normal| switch-to-buffer-[1-9]
-<kbd>Ctrl h</kbd>| Command| left
-<kbd>Ctrl h</kbd>| Command| left
-<kbd>Ctrl h</kbd>| Command| left
-        cnoremap <C-j> <Down>
-        cnoremap <C-k> <Up>
-        cnoremap <C-l> <Right>
-        cnoremap <C-a> <Home>
-        cnoremap <C-e> <End>
-        cnoremap <C-d> <Delete>
+
  
 
 
