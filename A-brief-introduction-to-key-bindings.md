@@ -9,13 +9,28 @@ Key Binding|Mode| Description|
 <kbd>SPC Q</kbd> |Normal| quit-without-saving
 <kbd>SPC d</kbd> |Normal| half-page-down
 <kbd>SPC u</kbd> |Normal| half-page-up
+<kbd>H</kbd> |Normal| beginning-of-line
+<kbd>L</kbd> |Normal| end-of-line
+<kbd>Y</kbd> |Normal| yank-to-the-end-of-line
+<kbd>U</kbd> |Normal| redo
+<kbd>;</kbd> |Normal| <kbd>:</kbd>
+<kbd>Ctrl h</kbd>| Insert| left
+<kbd>Ctrl j</kbd>| Insert| down
+<kbd>Ctrl k</kbd>| Insert| up
+<kbd>Ctrl l</kbd>| Insert| right
+<kbd>j j</kbd>| Insert| \<ESC>
+<kbd>j k</kbd>| Insert| \<ESC>
 <kbd>Ctrl h</kbd>| Command| left
 <kbd>Ctrl j</kbd>| Command| next-command
 <kbd>Ctrl k</kbd>| Command| previous-command
 <kbd>Ctrl l</kbd>| Command| right
-<kbd>Ctrl a</kbd>| Command| first-of-line
+<kbd>Ctrl a</kbd>| Command| beginning-of-line
 <kbd>Ctrl e</kbd>| Command| end-of-line
 <kbd>Ctrl d</kbd>| Command| delete
+<kbd>j j</kbd>| Command| \<ESC>
+<kbd>j k</kbd>| Command| \<ESC>
+<kbd>v</kbd>| Visual| \<ESC>
+
        
 
 
