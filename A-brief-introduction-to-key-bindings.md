@@ -44,7 +44,7 @@ Key Binding|Mode| Description|
 <kbd>SPC b l</kbd> |Normal| last-buffer
 <kbd>SPC b d</kbd> |Normal| delete-buffer
 <kbd>SPC b k</kbd> |Normal| kill-buffer
-<kbd>SPC [1-9]</kbd> |Normal| switch-to-buffer-[1-9]
+
 
  
 
@@ -64,3 +64,4 @@ Key Binding|Mode |Description|
 <kbd>SPC w \|</kbd> |Normal| split-window-vertical
 <kbd>SPC w =</kbd> |Normal| balance-windows
 <kbd>SPC w 2</kbd> |Normal| layout-double-columns
+<kbd>SPC [1-9]</kbd> |Normal| switch-to-window-[1-9]
