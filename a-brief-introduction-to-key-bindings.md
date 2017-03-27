@@ -19,11 +19,11 @@ Key Binding|Mode| Description|
 <kbd>Ctrl k</kbd>| Insert, Command| up, previous-command
 <kbd>Ctrl b</kbd>| Insert, Command| left
 <kbd>Ctrl f</kbd>| Insert, Command| right
+<kbd>Ctrl a</kbd>| Insert, Command| beginning-of-line
+<kbd>Ctrl e</kbd>| Insert, Command| end-of-line
+<kbd>Ctrl d</kbd>| Insert, Command| delete
 <kbd>j j</kbd>| Insert| \<ESC>
 <kbd>j k</kbd>| Insert| \<ESC>
-<kbd>Ctrl a</kbd>| Command| beginning-of-line
-<kbd>Ctrl e</kbd>| Command| end-of-line
-<kbd>Ctrl d</kbd>| Command| delete
 <kbd>j j</kbd>| Command| \<ESC>
 <kbd>j k</kbd>| Command| \<ESC>
 <kbd>v</kbd>| Visual| \<ESC>
