@@ -17,8 +17,8 @@ Key Binding|Mode| Description|
 <kbd>Ctrl h</kbd>| Insert, Command| backspace
 <kbd>Ctrl j</kbd>| Insert, Command| down, next-command
 <kbd>Ctrl k</kbd>| Insert, Command| up, previous-command
-<kbd>Ctrl b</kbd>| Insert, Command| left
-<kbd>Ctrl f</kbd>| Insert, Command| right
+<kbd>Ctrl b</kbd>| Insert, Command| left, backward
+<kbd>Ctrl f</kbd>| Insert, Command| right, forward
 <kbd>Ctrl a</kbd>| Insert, Command| beginning-of-line
 <kbd>Ctrl e</kbd>| Insert, Command| end-of-line
 <kbd>Ctrl d</kbd>| Insert, Command| delete
