@@ -55,6 +55,10 @@ Key Binding|Mode |Description|
 <kbd>SPC w j</kbd> |Normal| window-down
 <kbd>SPC w k</kbd> |Normal| window-up
 <kbd>SPC w l</kbd> |Normal| window-right
+<kbd>SPC w H</kbd> |Normal| expand-left-window
+<kbd>SPC w J</kbd> |Normal| expand-down-window
+<kbd>SPC w K</kbd> |Normal| expand-up-window
+<kbd>SPC w L</kbd> |Normal| expand-right-window
 <kbd>SPC w s</kbd> |Normal| split-window-below
 <kbd>SPC w -</kbd> |Normal| split-window-below
 <kbd>SPC w v</kbd> |Normal| split-window-vertical
