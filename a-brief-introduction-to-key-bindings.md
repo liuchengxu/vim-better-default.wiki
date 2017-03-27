@@ -14,16 +14,13 @@ Key Binding|Mode| Description|
 <kbd>Y</kbd> |Normal| yank-to-the-end-of-line
 <kbd>U</kbd> |Normal| redo
 <kbd>;</kbd> |Normal| <kbd>:</kbd>
-<kbd>Ctrl h</kbd>| Insert| left
-<kbd>Ctrl j</kbd>| Insert| down
-<kbd>Ctrl k</kbd>| Insert| up
-<kbd>Ctrl l</kbd>| Insert| right
+<kbd>Ctrl h</kbd>| Insert, Command| backspace
+<kbd>Ctrl j</kbd>| Insert, Command| down, next-command
+<kbd>Ctrl k</kbd>| Insert, Command| up, previous-command
+<kbd>Ctrl b</kbd>| Insert, Command| left
+<kbd>Ctrl f</kbd>| Insert, Command| right
 <kbd>j j</kbd>| Insert| \<ESC>
 <kbd>j k</kbd>| Insert| \<ESC>
-<kbd>Ctrl h</kbd>| Command| left
-<kbd>Ctrl j</kbd>| Command| next-command
-<kbd>Ctrl k</kbd>| Command| previous-command
-<kbd>Ctrl l</kbd>| Command| right
 <kbd>Ctrl a</kbd>| Command| beginning-of-line
 <kbd>Ctrl e</kbd>| Command| end-of-line
 <kbd>Ctrl d</kbd>| Command| delete
