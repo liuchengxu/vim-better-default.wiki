@@ -22,10 +22,8 @@ Key Binding|Mode| Description|
 <kbd>Ctrl a</kbd>| Insert, Command| beginning-of-line
 <kbd>Ctrl e</kbd>| Insert, Command| end-of-line
 <kbd>Ctrl d</kbd>| Insert, Command| delete
-<kbd>j j</kbd>| Insert| \<ESC>
-<kbd>j k</kbd>| Insert| \<ESC>
-<kbd>j j</kbd>| Command| \<ESC>
-<kbd>j k</kbd>| Command| \<ESC>
+<kbd>j j</kbd>| Insert, Comnand| \<ESC>
+<kbd>j k</kbd>| Insert, Command| \<ESC>
 <kbd>v</kbd>| Visual| \<ESC>
 
        
