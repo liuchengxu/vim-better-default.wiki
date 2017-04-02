@@ -13,7 +13,7 @@ Key Binding|Mode| Description|
 <kbd>L</kbd> |Normal| end-of-line
 <kbd>Y</kbd> |Normal| yank-to-the-end-of-line
 <kbd>U</kbd> |Normal| redo
-<kbd>;</kbd> |Normal| <kbd>:</kbd>
+<kbd>Enter</kbd> |Normal| <kbd>:</kbd>
 <kbd>Ctrl h</kbd>| Insert, Command| backspace
 <kbd>Ctrl j</kbd>| Insert, Command| down, next-command
 <kbd>Ctrl k</kbd>| Insert, Command| up, previous-command
