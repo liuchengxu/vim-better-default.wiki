@@ -64,3 +64,7 @@ Key Binding|Mode |Description|
 <kbd>SPC w =</kbd> |Normal| balance-windows
 <kbd>SPC w 2</kbd> |Normal| layout-double-columns
 <kbd>SPC [1-9]</kbd> |Normal| switch-to-window-[1-9]
+
+## Others
+
+- [Undefine the mapping `nnoremap <CR> :` in the quickfix window](https://superuser.com/questions/815416/hitting-enter-in-the-quickfix-window-doesnt-work)
